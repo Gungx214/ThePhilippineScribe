@@ -7,7 +7,7 @@ dek: Regional Chief Minister Abdulraof Macacua led the symbolic oathtaking on
   expanded Regional Peace and Order Council-Bangsamoro Autonomous Region in
   Muslim Mindanao.
 location: COTABATO CITY
-date: 2026-12-02T06:19:00.000+08:00
+date: 2026-12-02T06:24:00.000+08:00
 ---
 **COTABATO CITY** --- National line agencies, the police and military and the now duly-elected Bangsamoro regional officials had reorganized and expanded the Regional Peace and Order Council (RPOC) in the autonomous region, part of a regionwide peace and security initiative of its autonomous regional government.
 
