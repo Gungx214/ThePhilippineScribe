@@ -8,7 +8,7 @@ dek: The most affected by the encounter between members of the Moro Islamic
   women, children and elderly folks, now housed in makeshift evacuation sites
   and in houses of relatives in safe areas.
 location: COTABATO CITY
-date: 2026-12-02T09:35:00.000+08:00
+date: 2026-12-02T21:35:00.000+08:00
 ---
 **COTABATO CITY** --- More villagers in troubled enclaves Sultan Kudarat, Maguindanao del Norte had fled to safe areas after two members of the Moro Islamic Liberation Front were killed and three others were wounded in a clash on Monday, November 30, with soldiers dispatched to pacify two feuding groups in the municipality. 
 
