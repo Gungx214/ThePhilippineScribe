@@ -11,7 +11,7 @@ date: 2026-12-02T22:26:00.000+08:00
 ---
 **COTABATO CITY** --- President Ferdinand Marcos Jr. and Bangsamoro Chief Minister Abdulraof Macacua had agreed to keep cooperating in furthering peace and sustainable development in the autonomous region and in sustaining the dividends of the Southern Mindanao peace process during a meeting in Malacañang on Tuesday, December 1.
 
-Also present in the meeting were three other ranking officials of the Bangsamoro Autonomous Region in Muslim Mindanao, Naguib Sinarimbo, Jordan Bayam and Kitem Kadatuan, the region’s education, local government and labor and employment ministers, respectively.
+Also present in the meeting were three other ranking officials of the Bangsamoro Autonomous Region in Muslim Mindanao, Naguib Sinarimbo, Jordan Bayam and Kitem Kadatuan, Jr., the region’s education, local government and labor and employment ministers, respectively.
 
 President Marcos was a guest in the September 30 inaugural session in Cotabato city of the now-duly mandated 80-seat BARMM parliament, now composed of members elected during the September 14 first ever regional parliamentary polls.
 
