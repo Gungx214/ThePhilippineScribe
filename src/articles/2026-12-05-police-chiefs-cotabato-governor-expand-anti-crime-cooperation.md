@@ -7,7 +7,7 @@ dek: The chiefs of police in all towns in Cotabato and in its capital, Kidapawan
   law-enforcement activities in the province during their meeting on Friday,
   December 4, 2026.
 location: KIDAPAWAN CITY, Cotabato
-date: 2026-12-05T12:02:00.000+08:00
+date: 2026-12-05T23:02:00.000+08:00
 ---
 **KIDAPAWAN CITY, Cotabato --**- Governor Emmylou Taliño-Mendoza and the chiefs of police in 17 towns in Cotabato and in its provincial capital, Kidapawan City, had agreed to maximize cooperation in maintaining law and order in the province.
 
