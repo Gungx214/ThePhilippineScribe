@@ -20,4 +20,4 @@ Municipal health officials and the rescue-nurse Rolly Aquino, chief of the South
 
 Doctors had revived a companion of the three workers, Jethro Zaballero, now recuperating in their home in Barangay Simbo in Tupi. 
 
-South Cotabato Gov. Reynaldo Tamayo, Jr. has urged the owner of the piggery to help facilitate the burial of Consimino, Apable and Malida.
+South Cotabato Gov. Reynaldo Tamayo, Jr. had urged the owner of the piggery to help facilitate the burial of Consimino, Apable and Malida.
