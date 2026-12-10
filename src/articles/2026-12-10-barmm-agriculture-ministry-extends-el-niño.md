@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
 image: /images/uploads/953242732_2286896138554863_1396968512700539402_n.jpg
-title: BARMM  extends El Niño mitigation support to farmers, fisherfolk
+title: BARMM  extends El Niño mitigation support to farmers, fishermen
 dek: Hundreds benefited from the initial grant of El-Niño relief support to
   farmers in Maguindanao del Norte province by Bangsamoro agriculture officials
   on Tuesday, December 8, 2026.
