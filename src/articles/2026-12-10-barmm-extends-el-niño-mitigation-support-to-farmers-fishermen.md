@@ -24,6 +24,6 @@ About 70 percent of the population in towns in BARMM’s Maguindanao del Sur and
 
 The water level in rivers and swamps where they catch freshwater fishes are now markedly shallow owing to the drought brought about by the El Niño weather phenomenon.
 
-Farmers in beachfront areas in Maguindanao del Norte’s Datu Blah Sinsuat, Datu Odin Sinsuat, Sultan Mastura and Sultan Kudarat are occasionally engaged in deep-sea fishing in the territorial seas of the province.
+Farmers in beachfront areas in Maguindanao del Norte’s Datu Blah Sinsuat, Datu Odin Sinsuat, Sultan Mastura and Sultan Kudarat towns are occasionally engaged in deep-sea fishing in the territorial seas of the province.
 
 Mastura and Dumato separately told reporters on Wednesday that the office of Macacua, figurehead of the 80-seat BARMM parliament, supports the programs of MAFAR-BARMM meant to cushion the adverse effects of the El Niño on farmers in the autonomous region.
