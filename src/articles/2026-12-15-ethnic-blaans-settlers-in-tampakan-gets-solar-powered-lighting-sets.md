@@ -2,12 +2,8 @@
 layout: layouts/article.njk
 image: /images/uploads/received_1734633268272534.jpeg
 title: "Ethnic Blaans, settlers in Tampakan gets solar-powered lighting sets "
-dek: >
-  Many of the beneficiaries of the multi-sector outreach activity  in Barangay
-  Danlag in Tampakan, South Cotabato are ethnic Blaan families.
-
-
-  Photo shows a group, from among many recipients, showing the solar lighting devices they received last week, during a joint outreach mission in Barangay Danlag in Tampakan, by Blaan tribal leaders, barangay officials and SMI employees
+dek: Many of the beneficiaries of the multi-sector outreach activity  in
+  Barangay Danlag in Tampakan, South Cotabato are ethnic Blaan families.
 location: Koronadal City
 date: 2026-12-15T19:56:00.000+08:00
 ---
