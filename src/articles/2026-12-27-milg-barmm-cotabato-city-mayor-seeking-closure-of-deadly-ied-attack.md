@@ -2,7 +2,9 @@
 layout: layouts/article.njk
 image: /images/uploads/957869735_1191686096778114_4560464941813086913_n.jpg
 title: MILG-BARMM, Cotabato City mayor seeking closure of deadly IED attack
-dek: a
+dek: The two Philippine Marine personnel were guarding a stretch of a road in
+  Barangay Rosary Heights 5 in Cotabato City when the explosive went off,
+  killing one of them immediately.
 location: COTABATO CITY
 date: 2026-12-27T19:37:00.000+08:00
 ---
