@@ -1,6 +1,6 @@
 ---
 layout: layouts/article.njk
-image: /images/uploads/received_1151138300884968.jpeg
+image: /images/uploads/aa11.jpg
 title: 3 dead, 14 injured in 2 in Region 12 highway mishaps
 dek: Emergency responders immediately evacuated to a hospital all of the 10
   students badly injured when the coaster they were riding together crashed on
