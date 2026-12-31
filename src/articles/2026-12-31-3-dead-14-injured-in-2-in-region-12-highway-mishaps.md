@@ -6,7 +6,7 @@ dek: Emergency responders immediately evacuated to a hospital all of the 10
   students badly injured when the coaster they were riding together crashed on
   Tuesday night at the deep side of a highway in Bagumbayan, Sultan Kudarat.
 location: KORONADAL CITY
-date: 2026-12-31T18:25:00.000+08:00
+date: 2026-12-31T06:25:00.000+08:00
 ---
 **KORONADAL CITY** --- Three tricycle passengers died while 13 others were badly injured in two separate highway accidents on Tuesday night in the adjoining South Cotabato and Sultan Kudarat provinces in Region 12.
 
