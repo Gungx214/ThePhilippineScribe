@@ -6,7 +6,7 @@ dek: Kalamansig Mayor Ronan Eugene Garcia personally handed over tokens from his
   office to Cotabato Gov. Emmylou Taliño-Mendoza at the sideline of Tuesday’s
   event in their municipality..
 location: KALAMANSIG, Sultan Kudarat
-date: 2026-12-31T12:14:00.000+08:00
+date: 2026-12-31T18:14:00.000+08:00
 ---
 
 
