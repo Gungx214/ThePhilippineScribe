@@ -1,7 +1,7 @@
 ---
 layout: layouts/article.njk
 image: /images/uploads/aa11.jpg
-title: 3 dead, 14 injured in 2 in Region 12 highway mishaps
+title: 3 dead, 14 injured in 2 Region 12 highway mishaps
 dek: Emergency responders immediately evacuated to a hospital all of the 10
   students badly injured when the coaster they were riding together crashed on
   Tuesday night at the deep side of a highway in Bagumbayan, Sultan Kudarat.
